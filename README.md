@@ -9,7 +9,7 @@
  
 Control your mouse using hand gestures and a webcam without touching your physical mouse.
 
-## 🖱️ Features of this tools
+## 🖱️ Features
 - Left Click (index + thumb pinch)
 - Right Click (middle + thumb pinch)
 - Drag & Drop (hold index + thumb)
