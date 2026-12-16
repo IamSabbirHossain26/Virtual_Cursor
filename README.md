@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/badge/License-MIT-informational)
 
 
-# Virtual Cursor
+# Virtual Cursor projects
  
 Control your mouse using hand gestures and a webcam without touching your physical mouse.
 
